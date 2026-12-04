@@ -1,4 +1,4 @@
-### Hi, I'm Rae
+### Hi, I'm Igor Gazzola
 
 I build software with AI coding agents (Claude Code and Codex) and the tooling that keeps them
 honest: a hook that won't let an agent say "done" until its checks have run, a guard that asks
